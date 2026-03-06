@@ -1,65 +1,210 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
-    <title>Pizzeria Don Fuego</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzeria Don fuego</title>
+    <style>
+        a{
+            margin-right: 15px;
+            color: #D4AF37;
+        }
+        header{
+            text-align: center;
+        }
+        nav{
+            text-align: center;
+        }
+        body{
+            background-color: #0F1720;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+        footer{
+            text-align: center;
+            color: #D4AF37;
+        }
+        h2, h3{
+            color: #D4AF37;
+        }
+        p{
+            color: #F1F5F9;
+        }
+        li{
+            color: #F1F5F9; 
+        }
+        #Inicio{
+            background-color: #3a4e66;
+            height: 230px;
+            border: 1px solid #D4AF37;
+            border-radius: 15px;
+            padding: 15px;
+            margin-top: 10px;
+        }
+        #Historia{
+            background-color: #5f80aa;
+            height: 250px;
+            border: 1px solid #D4AF37;
+            border-radius: 15px;
+            padding: 15px;
+            margin-top: 10px;
+        }
+        #Productos{
+            background-color: #3a4e66;
+            height: 450px;
+            border: 1px solid #D4AF37;
+            border-radius: 15px;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        #Galeria{
+            background-color: #5f80aa;
+            height: 500px;
+            border: 1px solid #D4AF37;
+            border-radius: 15px;
+            padding: 15px;
+            margin-top: 10px;
+        }
+        #Contacto{
+            background-color: #3a4e66;
+            height: 550px;
+            border: 1px solid #D4AF37;
+            border-radius: 15px;
+            padding: 15px;
+            margin-top: 10px;
+        }
+        th{
+            padding: 10px;
+            background-color: #0D0D0D;
+            color: #F1F5F9;
+        }
+        td{
+            padding: 9px;
+            text-align: center;
+            color: #F1F5F9;
+        }
+        table,th,td{
+            border: 2px solid #D4AF37;
+            border-collapse: collapse;
+        }
+        div{
+            display: inline-block;
+            margin: 10px;
+        }
+        h3{
+            text-align: center;
+        }
+    </style>
 </head>
+<body >
+    <header>
+        <img src="img/logo.png" alt="Logo" width="300px">
+    </header>
 
-<body>
+    <nav>
+        <a href="#Inicio">Inicio</a>
+        <a href="#Historia">Historia</a>
+        <a href="#Productos">Productos</a>
+        <a href="#Galeria">Galeria</a>
+        <a href="#Contacto">Contacto</a>
+    </nav>
 
-<header>
-    <!-- Logo -->
-</header>
+    <main>
+        <hr>
+        <section id="Inicio">
+            <h2>La mejor pizzeria de la ciudad</h2>
+            <p>Deleitate con una experiencia unica, con sabores e ingredientes que explotaran tu paladar, te dejo un poco para que te antojes</p>
+            <ul>
+                <li>Parmigiano Reggiano</li>
+                <li>Carne Wagyu</li>
+                <li>Trufa negra</li>
+                <li>Miel picante</li>
+                <li>Prosciutto Crudo</li>
+            </ul>
+        </section>
+        <section id="Historia">
+            <h2>Historia</h2>
+            <table>
+                <tr>
+                    <th>Año</th>
+                    <th>Historia</th>
+                </tr>
+                <tr>
+                    <td>2014</td>
+                    <td>Se funda la pizzería con recetas familiares.</td>
+                </tr>
+                <tr>
+                    <td>2019</td>
+                    <td>Se abre el segundo local por crecimiento.</td>
+                </tr>
+                <tr>
+                    <td>2023</td>
+                    <td>Reconocidos como una de las mejores pizzas de la ciudad.</td>
+                </tr>
+            </table>
 
-<nav>
-    <!-- Menú de navegación -->
-</nav>
+        </section>
+        <section id="Productos">
+            <h2>Productos</h2>
+            <p>Nuestros productos estrellas, simplemente deliciosos</p>
+            <div>
+                <h3>Pizza Don Fuego</h3>
+                <img src="img/producto1.png" alt="Pizza Don Fuego" width="300px">
+                <ul>
+                    <li>Mozzarella</li>
+                    <li>Pepperoni premium</li>
+                    <li>Panceta crocante</li>
+                    <li>Miel picante</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Pizza Imperial</h3>
+                <img src="img/producto2.png" alt="Pizza Imperial" width="300px">
+                <ul>
+                    <li>Burrata cremosa</li>
+                    <li>Prosciutto crudo</li>
+                    <li>Rúcula fresca</li>
+                    <li>Aceite de oliva extra virgen</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Pizza Trufada</h3>
+                <img src="img/producto3.png" alt="Pizza Imperial" width="300px">
+                <ul>
+                    <li>Mozzarella</li>
+                    <li>Champiñones</li>
+                    <li>Aceite de trufa</li>
+                    <li>Parmigiano reggiano</li>
+                </ul>
+            </div>
+        </section>
+        <section id="Galeria">
+            <table>
+            <h2>Galeria</h2>
+            <p>Un poco de nuestra galeria</p>
+                <tr>
+                    <td><img src="img/galeria1.png" alt="Foto1" width="300px"></td>
+                    <td><img src="img/galeria2.png" alt="Foto2" width="300px"></td>
+                    <td><img src="img/galeria3.png" alt="Foto3" width="300px"></td>
+                </tr>
+                <tr>
+                    <td><img src="img/galeria4.png" alt="Foto4" width="300px"></td>
+                    <td><img src="img/galeria5.png" alt="Foto5" width="300px"></td>
+                    <td><img src="img/galeria6.png" alt="Foto6" width="300px"></td>
+                </tr>
+            </table>
+        </section>
 
-<main>
+        <section id="Contacto">
+            <h2>Como llegar</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.6593144133526!2d-75.59349482627252!3d6.176341827102846!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e46824f5773b1cd%3A0x5252c7aa8134994d!2sViva%20Centro%20Comercial!5e0!3m2!1ses!2sco!4v1772767379901!5m2!1ses!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
 
-    <section id="Inicio">
-        <h2>Inicio</h2>
-        <!-- Introducción -->
-    </section>
+    </main>
 
-    <section id="Historia">
-        <h2>Historia</h2>
-        <!-- Tabla de historia -->
-    </section>
-
-    <section id="Productos">
-        <h2>Productos</h2>
-
-        <div>
-            <h3>Producto 1</h3>
-        </div>
-
-        <div>
-            <h3>Producto 2</h3>
-        </div>
-
-        <div>
-            <h3>Producto 3</h3>
-        </div>
-
-    </section>
-
-    <section id="Galeria">
-        <h2>Galería</h2>
-        <!-- Imágenes -->
-    </section>
-
-    <section id="Contacto">
-        <h2>Contacto</h2>
-        <!-- Mapa -->
-    </section>
-
-</main>
-
-<footer>
-    <!-- Derechos reservados -->
-</footer>
-
+    <footer>
+        <p>Derechos reservados ©</p>
+    </footer>
+    
 </body>
 </html>
